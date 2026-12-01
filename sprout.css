@@ -126,6 +126,11 @@
 .page-sprout .sp-companion-art img { object-position: 68% center; }
 .page-sprout .sp-companion .sp-eyebrow { color: #f9bb77; }
 
+/* Coming soon: planned features, laid out like the feature grid. */
+.page-sprout .sp-next { background: #163524; border-block: 1px solid #c4f47b12; }
+.page-sprout .sp-next .sp-section-heading h3 { color: var(--sp-muted); font-size: 20px; }
+.page-sprout .sp-next-note { margin-top: 32px; color: var(--sp-muted); font-size: 15px; }
+
 /* A spacious closing invitation; no live-download promise. */
 .page-sprout .sp-finale { text-align: center; position: relative; overflow: hidden; background: radial-gradient(ellipse at 50% 40%, #274a2c 0, #10291d 65%, #0d2118 100%); }
 .page-sprout .sp-finale .sp-status { margin-bottom: 30px; }
