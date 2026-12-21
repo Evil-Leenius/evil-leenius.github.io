@@ -1,0 +1,27 @@
+{
+  "format": 1,
+  "releases": [
+    {
+      "version": "1.1",
+      "date": "",
+      "greeting": "I’ve been busy at the forge!",
+      "highlights": [
+        {
+          "id": "jungle-vault",
+          "picture": "scene:jungle",
+          "title": "The temple’s hidden vault",
+          "body": "Jungle temple cities now hide a treasure vault, with a trail of clues that leads you to it."
+        }
+      ],
+      "changes": [
+        {
+          "heading": "New",
+          "items": [
+            { "title": "The temple’s hidden vault.", "text": "Jungle temple cities now hide a treasure vault, with a trail of clues that leads you to it." },
+            { "title": "What’s new.", "text": "After an update, the blacksmith shows you the main changes." }
+          ]
+        }
+      ]
+    }
+  ]
+}

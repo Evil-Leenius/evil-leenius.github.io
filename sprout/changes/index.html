@@ -11,6 +11,7 @@
   <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
   <link rel="stylesheet" href="styles.css?v=5fd6188743">
   <script src="components.js?v=4950b00b88" defer></script>
+  <script src="sprout/changes/changes.js" defer></script>
 </head>
 <body class="page-privacy page-changes">
   <a class="skip-link" href="sprout/changes/#main">Skip to content</a>
@@ -22,20 +23,12 @@
         <h1>Change log.</h1>
         <p class="policy-subtitle">What changed in each version of Sprout.</p>
         <p>The app shows the main changes after you update. Everything is listed here, newest first.</p>
-        <p class="policy-updated">Last updated: <time datetime="2026-12-20">20 December 2026</time></p>
       </header>
 
-      <article class="policy-body" aria-label="Sprout change log">
-        <!-- One section for each version, newest first. Copy this section for a new version and change its id, heading and list. -->
-        <section class="policy-section" id="v1-1" aria-labelledby="h-v1-1">
-          <h2 id="h-v1-1">Version 1.1</h2>
-          <p class="policy-updated">Coming in the next update</p>
-          <h3>New</h3>
-          <ul>
-            <li><strong>The temple&rsquo;s hidden vault.</strong> Jungle temple cities now hide a treasure vault, with a trail of clues that leads you to it.</li>
-            <li><strong>What&rsquo;s new.</strong> After an update, the blacksmith shows you the main changes.</li>
-          </ul>
-        </section>
+      <!-- Drawn from sprout/changes.json, the one file the apps and this page share (see sprout/CHANGES.md). -->
+      <article class="policy-body" id="releases" aria-label="Sprout change log" aria-live="polite">
+        <p id="releases-status">Loading the change log&hellip;</p>
+        <noscript><p>This page needs JavaScript to show the change log.</p></noscript>
       </article>
       <a class="btn btn-lime policy-home" href="sprout.html">Back to Sprout</a>
     </div>
