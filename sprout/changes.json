@@ -27,12 +27,24 @@
               "text": "After an update, the blacksmith shows you the main changes."
             },
             {
+              "title": "Towns and Metropolises.",
+              "text": "Ask for a town, a city or a metropolis and Sprout builds a far bigger place, with up to 500 buildings along winding streets. Add the word metropolitan for a dense city look in stone and brick, or ask for a Christmas town."
+            },
+            {
               "title": "Christmas villages.",
               "text": "Ask for a Christmas village and Sprout builds one, with a tree in the square, gingerbread cottages and festive food in the chests."
             },
             {
               "title": "The blacksmith at work.",
               "text": "While your world is being made, the blacksmith hammers away and a progress bar shows how far along it is."
+            }
+          ]
+        },
+        {
+          "heading": "Improved",
+          "items": [
+            {
+              "text": "Sprout now builds your world first. You are only asked to pay when you save or open it."
             }
           ]
         },
