@@ -1,0 +1,6 @@
+{
+  "bump": "minor",
+  "heading": "Improved",
+  "text": "Sprout now builds your world first. You are only asked to pay when you save or open it.",
+  "order": 45
+}
