@@ -1,0 +1,50 @@
+{
+  "format": 1,
+  "baseline": "1.0.2",
+  "releases": [
+    {
+      "version": "1.1.0",
+      "date": "",
+      "greeting": "I’ve been busy at the forge!",
+      "highlights": [
+        {
+          "id": "jungle-vault",
+          "picture": "scene:jungle",
+          "title": "The temple’s hidden vault",
+          "body": "Jungle temple cities now hide a treasure vault, with a trail of clues that leads you to it."
+        }
+      ],
+      "changes": [
+        {
+          "heading": "New",
+          "items": [
+            {
+              "title": "The temple’s hidden vault.",
+              "text": "Jungle temple cities now hide a treasure vault, with a trail of clues that leads you to it."
+            },
+            {
+              "title": "What’s new.",
+              "text": "After an update, the blacksmith shows you the main changes."
+            },
+            {
+              "title": "Christmas villages.",
+              "text": "Ask for a Christmas village and Sprout builds one, with a tree in the square, gingerbread cottages and festive food in the chests."
+            },
+            {
+              "title": "The blacksmith at work.",
+              "text": "While your world is being made, the blacksmith hammers away and a progress bar shows how far along it is."
+            }
+          ]
+        },
+        {
+          "heading": "Fixed",
+          "items": [
+            {
+              "text": "Chests in Sprout’s villages now face into the room."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
