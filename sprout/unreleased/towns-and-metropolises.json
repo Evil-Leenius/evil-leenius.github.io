@@ -5,7 +5,7 @@
   "text": "Ask for a town, a city or a metropolis and Sprout builds a far bigger place, with up to 500 buildings along winding streets. Add the word metropolitan for a dense city look in stone and brick, or ask for a Christmas town.",
   "order": 25,
   "highlight": {
-    "picture": "scene:village",
+    "picture": "image:WhatsNewTowns",
     "title": "Towns and Metropolises",
     "body": "Ask for a town, a city or a metropolis and Sprout builds a far bigger place, with up to 500 buildings along winding streets."
   }

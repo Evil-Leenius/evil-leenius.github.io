@@ -5,7 +5,7 @@
   "text": "Jungle temple cities now hide a treasure vault, with a trail of clues that leads you to it.",
   "order": 10,
   "highlight": {
-    "picture": "scene:jungle",
+    "picture": "image:WhatsNewVault",
     "title": "The temple’s hidden vault",
     "body": "Jungle temple cities now hide a treasure vault, with a trail of clues that leads you to it."
   }
