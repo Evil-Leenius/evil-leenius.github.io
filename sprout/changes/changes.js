@@ -17,6 +17,27 @@
     if (release.date) { const t = el('time', day(release.date)); t.dateTime = release.date; when.append(t); }
     else when.textContent = 'Coming in the next update';
     s.append(when);
+    // The main changes that have a picture of their own ("image:Name" is sprout/changes/img/Name.jpg; the app's drawn scenes have none here).
+    const pictured = (release.highlights || []).filter((h) => /^image:[A-Za-z0-9_-]+$/.test(h.picture || ''));
+    if (pictured.length) {
+      const list = el('ul', null, 'changes-highlights');
+      for (const h of pictured) {
+        const figure = el('figure', null, 'changes-highlight');
+        const img = el('img');
+        img.src = 'sprout/changes/img/' + h.picture.slice(6) + '.jpg';
+        img.alt = '';
+        img.loading = 'lazy';
+        img.width = 1360;
+        img.height = 800;
+        const caption = el('figcaption');
+        caption.append(el('strong', h.title), el('span', h.body));
+        figure.append(img, caption);
+        const item = el('li');
+        item.append(figure);
+        list.append(item);
+      }
+      s.append(list);
+    }
     for (const group of release.changes || []) {
       if (group.heading) s.append(el('h3', group.heading));
       const list = el('ul');
