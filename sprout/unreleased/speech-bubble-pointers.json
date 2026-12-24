@@ -1,0 +1,5 @@
+{
+  "bump": "patch",
+  "heading": "Fixed",
+  "text": "The pointer on the blacksmith’s speech bubbles now joins the bubble properly."
+}
