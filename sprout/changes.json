@@ -12,6 +12,18 @@
           "picture": "scene:jungle",
           "title": "The temple’s hidden vault",
           "body": "Jungle temple cities now hide a treasure vault, with a trail of clues that leads you to it."
+        },
+        {
+          "id": "towns-and-metropolises",
+          "picture": "scene:village",
+          "title": "Towns and Metropolises",
+          "body": "Ask for a town, a city or a metropolis and Sprout builds a far bigger place, with up to 500 buildings along winding streets."
+        },
+        {
+          "id": "christmas-village",
+          "picture": "scene:snowy",
+          "title": "Christmas villages",
+          "body": "Ask for a Christmas village and Sprout builds one, with a tree in the square, gingerbread cottages and festive food in the chests."
         }
       ],
       "changes": [
