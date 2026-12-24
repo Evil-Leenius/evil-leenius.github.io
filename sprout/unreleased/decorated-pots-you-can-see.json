@@ -1,0 +1,6 @@
+{
+  "bump": "patch",
+  "heading": "Fixed",
+  "title": "Decorated pots you can see.",
+  "text": "On Java, the decorated pots in jungle temples were invisible but still blocked the way. They now show as they should."
+}

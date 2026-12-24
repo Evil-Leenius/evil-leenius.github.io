@@ -65,6 +65,10 @@
           "items": [
             {
               "text": "Chests in Sprout’s villages now face into the room."
+            },
+            {
+              "title": "Decorated pots you can see.",
+              "text": "On Java, the decorated pots in jungle temples were invisible but still blocked the way. They now show as they should."
             }
           ]
         }
