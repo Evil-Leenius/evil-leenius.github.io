@@ -61,7 +61,7 @@ Step 3 is also run whenever a note changes the next version, so the apps being b
 | `highlights` | The cards the app shows, five at most: `id` (unique within the release), `picture`, `title`, `body`. A release with no highlights shows nothing in the app. |
 | `changes` | Everything, for the page: groups with a `heading` ("New", "Fixed") and `items`, each a `text` with an optional bold `title`. |
 
-`picture` is `scene:<name>` for one of the landscapes the app draws itself (`snowy`, `village`, `islands`, `cherry`, `desert`, `jungle`, `canyons`, `mushrooms`, `caves`), or `image:<name>` for a picture that has been added to both apps under that name.
+`picture` is `scene:<name>` for one of the landscapes the app draws itself (`snowy`, `village`, `islands`, `cherry`, `desert`, `jungle`, `canyons`, `mushrooms`, `caves`), or `image:<name>` for a picture that has been added under that name to both apps (the Swift asset catalogue, and the Unity app's `Resources/Art`) and to this site as `sprout/changes/img/<name>.jpg` (1360 by 800), which the change log page shows above the release's list.
 
 Text is plain text: no HTML or Markdown.
 
