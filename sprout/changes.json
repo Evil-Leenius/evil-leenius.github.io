@@ -56,6 +56,10 @@
           "heading": "Improved",
           "items": [
             {
+              "title": "See what Sprout is doing.",
+              "text": "While a world is being built, a line under the progress bar now says what Sprout is doing, such as finding the seed, laying out a town’s streets or writing the world file. The bar also keeps moving while a town is planned."
+            },
+            {
               "text": "Sprout now builds your world first. You are only asked to pay when you save or open it."
             }
           ]
