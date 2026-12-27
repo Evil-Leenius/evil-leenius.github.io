@@ -49,6 +49,10 @@
             {
               "title": "The blacksmith at work.",
               "text": "While your world is being made, the blacksmith hammers away and a progress bar shows how far along it is."
+            },
+            {
+              "title": "A blacksmith with a sense of humour.",
+              "text": "While your world is being built, the line under the bar now makes light comments about what Sprout is doing, a new one every few seconds, and jokes about the wait on a long build."
             }
           ]
         },
