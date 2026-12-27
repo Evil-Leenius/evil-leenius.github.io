@@ -1,0 +1,6 @@
+{
+  "bump": "patch",
+  "heading": "Fixed",
+  "title": "Temple stairs you can climb back up.",
+  "text": "Inside the jungle temples, stairs now meet the floor at both ends and have a landing at the top and bottom, so you can go back up the way you came down."
+}
