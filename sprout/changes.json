@@ -65,6 +65,10 @@
             },
             {
               "text": "Sprout now builds your world first. You are only asked to pay when you save or open it."
+            },
+            {
+              "title": "Deeper, darker temple mazes.",
+              "text": "The three mazes under the jungle temple city each have a look of their own: overgrown stone, a tomb and a furnace. Winding stairs replace the ladders between them, and the lowest maze is the hardest, with more traps, more monsters, arrows tipped with poison and corridors of lava to cross on stepping stones."
             }
           ]
         },
@@ -80,6 +84,10 @@
             },
             {
               "text": "The pointer on the blacksmith’s speech bubbles now joins the bubble properly."
+            },
+            {
+              "title": "Temple stairs you can climb back up.",
+              "text": "Inside the jungle temples, stairs now meet the floor at both ends and have a landing at the top and bottom, so you can go back up the way you came down."
             }
           ]
         }
