@@ -53,6 +53,10 @@
             {
               "title": "A blacksmith with a sense of humour.",
               "text": "While your world is being built, the line under the bar now makes light comments about what Sprout is doing, a new one every few seconds, and jokes about the wait on a long build."
+            },
+            {
+              "title": "The blacksmith finds your seed.",
+              "text": "After Grow my seed, the blacksmith hops over to his pile of glowing blocks and rummages through it while Sprout searches. When the seed is found he holds it up and a sprout grows out of it."
             }
           ]
         },
