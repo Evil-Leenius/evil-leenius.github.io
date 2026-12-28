@@ -1,0 +1,6 @@
+{
+  "bump": "patch",
+  "heading": "Fixed",
+  "title": "World names stay friendly.",
+  "text": "A name Sprout writes for your world can no longer contain rude words."
+}
