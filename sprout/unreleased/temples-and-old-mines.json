@@ -1,0 +1,6 @@
+{
+  "bump": "patch",
+  "heading": "Fixed",
+  "title": "Temples and old mines.",
+  "text": "Ask for “a village with a temple”, “a sunken temple” or “disused mines” and Sprout now knows what you mean. If a temple doesn’t suit your kind of land, it tells you."
+}
