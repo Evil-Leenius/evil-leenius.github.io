@@ -72,7 +72,7 @@
             },
             {
               "title": "A grander temple treasure room.",
-              "text": "The treasure room under the jungle temple city is now a vaulted hall: columns stand in the lava, the armour waits in arched alcoves across emerald stepping stones, and a deepslate stair climbs over the moat to the diamond armour between the two stone faces."
+              "text": "The treasure room under the jungle temple city is now a vaulted hall: carved arches with emerald panels line the walls, the far corners have broken open to the lava behind, columns stand in the moat, the armour waits in arched alcoves across emerald stepping stones, and a deepslate stair climbs to the diamond armour between the two stone faces."
             },
             {
               "title": "Deeper, darker temple mazes.",
@@ -81,6 +81,10 @@
             {
               "title": "Every world in one place.",
               "text": "Every world you build and every seed you find now goes into Worlds by itself, with the newest at the top. There is no bookmark to press any more."
+            },
+            {
+              "title": "A new walkthrough.",
+              "text": "The blacksmith’s tour now follows one small world from start to finish: he builds it in front of you, then shows what you can do with it and where it is kept. To see it again, choose Show the tour again in Settings."
             }
           ]
         },
@@ -101,6 +105,10 @@
             {
               "title": "Only what you ask for.",
               "text": "Sprout no longer adds things you didn’t mention, such as an igloo in your snowy mountains, so a plain seed stays a plain seed."
+            },
+            {
+              "title": "See what you’re typing.",
+              "text": "On iPhone, the keyboard no longer covers part of the box where you describe your world."
             },
             {
               "text": "The pointer on the blacksmith’s speech bubbles now joins the bubble properly."
