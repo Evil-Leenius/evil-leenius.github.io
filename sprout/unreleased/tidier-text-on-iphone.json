@@ -1,0 +1,6 @@
+{
+  "bump": "patch",
+  "heading": "Fixed",
+  "title": "Tidier text on iPhone.",
+  "text": "The example on the Create screen is now shown in full on smaller iPhones, and a world’s details no longer show behind the clock as you scroll."
+}
