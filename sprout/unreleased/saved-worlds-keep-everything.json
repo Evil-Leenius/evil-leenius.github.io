@@ -1,0 +1,6 @@
+{
+  "bump": "patch",
+  "heading": "Fixed",
+  "title": "Saved worlds keep everything.",
+  "text": "If you typed a seed and asked for something Sprout adds, such as a village, reopening that world from Worlds or from a shared recipe could lose the additions. Now it keeps them."
+}
