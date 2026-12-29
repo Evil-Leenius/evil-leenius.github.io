@@ -119,6 +119,10 @@
               "text": "Sprout no longer adds things you didn’t mention, such as an igloo in your snowy mountains, so a plain seed stays a plain seed."
             },
             {
+              "title": "Saved worlds keep everything.",
+              "text": "If you typed a seed and asked for something Sprout adds, such as a village, reopening that world from Worlds or from a shared recipe could lose the additions. Now it keeps them."
+            },
+            {
               "title": "See what you’re typing.",
               "text": "On iPhone, the keyboard no longer covers part of the box where you describe your world."
             },
