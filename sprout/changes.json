@@ -75,6 +75,10 @@
               "text": "The treasure room under the jungle temple city is now a vaulted hall: carved arches with emerald panels line the walls, the far corners have broken open to the lava behind, columns stand in the moat, the armour waits in arched alcoves across emerald stepping stones, and a deepslate stair climbs to the diamond armour between the two stone faces."
             },
             {
+              "title": "Better streets in Giant villages.",
+              "text": "The streets of a Giant village are now paved and lined with lamp posts, with edging and plants along the paths to its houses."
+            },
+            {
               "title": "Deeper, darker temple mazes.",
               "text": "The three mazes under the jungle temple city each have a look of their own: overgrown stone, a tomb and a furnace. Winding stairs replace the ladders between them, and the lowest maze is the hardest, with more traps, more monsters, arrows tipped with poison and corridors of lava to cross on stepping stones."
             },
@@ -101,6 +105,14 @@
             {
               "title": "World names stay friendly.",
               "text": "A name Sprout writes for your world can no longer contain rude words."
+            },
+            {
+              "title": "Horses on Bedrock.",
+              "text": "Horses you ask for, on a ranch or at your start, were missing on Bedrock. They now appear."
+            },
+            {
+              "title": "Norse villages built in full.",
+              "text": "Giant Norse villages no longer lose landmarks at their edges. On Java, the hanging chains and the beetroot in the field were missing and now appear."
             },
             {
               "title": "Only what you ask for.",

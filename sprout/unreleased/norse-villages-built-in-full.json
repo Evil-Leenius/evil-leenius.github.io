@@ -1,0 +1,6 @@
+{
+  "bump": "patch",
+  "heading": "Fixed",
+  "title": "Norse villages built in full.",
+  "text": "Giant Norse villages no longer lose landmarks at their edges. On Java, the hanging chains and the beetroot in the field were missing and now appear."
+}

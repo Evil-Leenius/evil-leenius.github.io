@@ -1,0 +1,6 @@
+{
+  "bump": "patch",
+  "heading": "Fixed",
+  "title": "Horses on Bedrock.",
+  "text": "Horses you ask for, on a ranch or at your start, were missing on Bedrock. They now appear."
+}
