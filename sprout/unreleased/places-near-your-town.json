@@ -1,0 +1,6 @@
+{
+  "bump": "patch",
+  "heading": "Fixed",
+  "title": "Places near your town.",
+  "text": "Ask for a town near a cherry grove and Sprout now finds you a grove, where before it could forget it. And when a town takes up the room, a big build such as a maze stands a little further out instead of going missing."
+}
