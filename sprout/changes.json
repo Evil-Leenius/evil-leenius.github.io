@@ -96,6 +96,10 @@
           "heading": "Fixed",
           "items": [
             {
+              "title": "Buildings level with the ground.",
+              "text": "Sprout’s buildings and your own Blocksmith models stood a block too low in new worlds, and mazes and caves two. They now sit level with the ground. In Java, the land is no longer dug away around cellars and foundations. Worlds you have already made don’t change."
+            },
+            {
               "text": "Chests in Sprout’s villages now face into the room."
             },
             {
